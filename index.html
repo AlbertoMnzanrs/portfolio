@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tu Nombre — Desarrollador</title>
+    <title>Alberto Manzanares — Desarrollador</title>
     <meta name="description" content="Portafolio de desarrollador. Proyectos, experiencia y contacto." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,83 +11,78 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
-        theme: { extend: { fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui" ] } } },
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+            backgroundImage: {
+              'body-pattern': "url('assets/fondo.webp')",
+              'header-pattern': "url('assets/header-bg.webp')",
+              'footer-pattern': "url('assets/header-bg.webp')"
+            }
+          }
+        },
         darkMode: 'class'
       }
     </script>
     <link rel="icon" href="favicon.ico" />
   </head>
-  <body class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
+  <body class="min-h-screen bg-body-pattern bg-cover bg-center bg-fixed text-neutral-900 dark:text-neutral-100">
+    <!-- Overlay para legibilidad -->
+    <div class="fixed inset-0 -z-10 bg-white/50 dark:bg-neutral-950/70 backdrop-blur"></div>
+
     <!-- Header -->
-    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-neutral-900/60">
-      <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
-        <a href="#" class="font-extrabold tracking-tight text-lg">TuNombre.dev</a>
-        <nav class="hidden sm:flex gap-6 text-sm">
-          <a href="#proyectos" class="hover:underline">Proyectos</a>
-          <a href="#experiencia" class="hover:underline">Experiencia</a>
-          <a href="#habilidades" class="hover:underline">Habilidades</a>
-          <a href="#contacto" class="hover:underline">Contacto</a>
-        </nav>
-        <button id="toggleTheme" aria-label="Cambiar tema" class="rounded-xl border px-3 py-1 text-sm">
-          🌙/☀️
-        </button>
+    <header class="sticky top-0 z-50 bg-header-pattern bg-cover bg-center">
+      <div class="backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-neutral-900/60">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+          <a href="#" class="font-extrabold tracking-tight text-lg">Alberto Manzanares</a>
+          <nav class="hidden sm:flex gap-6 text-sm">
+            <a href="#proyectos" class="hover:underline">Proyectos</a>
+            <a href="#habilidades" class="hover:underline">Habilidades</a>
+            <a href="#contacto" class="hover:underline">Contacto</a>
+          </nav>
+          <button id="toggleTheme" aria-label="Cambiar tema" class="rounded-xl border px-3 py-1 text-sm">🌙/☀️</button>
+        </div>
       </div>
     </header>
 
-    <!-- Hero -->
+    <!-- datos -->
     <section class="max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
       <div>
-        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Hola, soy <span class="text-blue-600">Tu Nombre</span></h1>
-        <p class="mt-4 text-lg text-neutral-600 dark:text-neutral-300">Desarrollador {Java | Python | React}. Construyo aplicaciones claras, rápidas y mantenibles.</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Hola, soy <span class="text-blue-600">Alberto Manzanares</span></h1>
+        <p class="mt-4 text-lg text-neutral-700 dark:text-neutral-300">Desarrollador Python, Java, CSS, HTML, SQL.</p>
         <div class="mt-6 flex gap-3">
           <a href="#proyectos" class="px-4 py-2 rounded-xl bg-blue-600 text-white">Ver proyectos</a>
           <a href="CV.pdf" class="px-4 py-2 rounded-xl border">Descargar CV</a>
         </div>
-        <div class="mt-4 text-sm text-neutral-500 dark:text-neutral-400">Madrid · Disponible para remoto</div>
+        <div class="mt-4 text-sm text-neutral-600 dark:text-neutral-400">Madrid · Disponible para remoto</div>
       </div>
-      <div class="aspect-video rounded-2xl border overflow-hidden">
-        <img src="assets/cover.jpg" alt="Imagen representativa" class="w-full h-full object-cover" />
+      <div class="w-40 h-40 rounded-full overflow-hidden flex items-start justify-center bg-white/80 border">
+        <img src="assets/cover.jpg" alt="Imagen representativa" class="w-full h-full object-contain" />
       </div>
     </section>
 
     <!-- Proyectos -->
     <section id="proyectos" class="max-w-5xl mx-auto px-4 py-12">
       <h2 class="text-2xl font-bold">Proyectos destacados</h2>
-      <p class="text-sm text-neutral-500 dark:text-neutral-400">Código abierto y comerciales.</p>
       <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Card proyecto -->
-        <article class="rounded-2xl border overflow-hidden flex flex-col">
-          <img src="assets/proyecto1.png" alt="Proyecto 1" class="h-40 w-full object-cover" />
+        <article class="rounded-2xl border overflow-hidden flex flex-col bg-white/80 dark:bg-neutral-900/80">
+          <img src="assets/proyecto1.jpeg" alt="Proyecto 1" class="h-40 w-full object-cover" />
           <div class="p-4 flex-1 flex flex-col">
             <h3 class="font-semibold">Chatbox de idiomas</h3>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">React + Vite + Tailwind. Backend Python. Estado persistente.</p>
-            <ul class="mt-2 text-xs list-disc list-inside text-neutral-500 dark:text-neutral-400">
-              <li>Autenticación opcional</li>
+            <p class="mt-1 text-sm text-neutral-700 dark:text-neutral-300">React + Vite + Tailwind. Backend Python. Estado persistente.</p>
+            <ul class="mt-2 text-xs list-disc list-inside text-neutral-600 dark:text-neutral-400">
+              <li>Práctica de idiomas</li>
               <li>Adaptación por nivel</li>
-              <li>Despliegue en Pages</li>
             </ul>
             <div class="mt-4 flex gap-3 text-sm">
-              <a href="https://github.com/tuusuario/chatbox-idiomas" class="underline">Código</a>
-              <a href="https://tuusuario.github.io/chatbox-idiomas/" class="underline">Demo</a>
+              <a href="https://github.com/AlbertoMnzanrs/chatbox-idiomas" class="underline">Código</a>
+              <a href="https://AlbertoMnzanrs.github.io/chatbox-idiomas/" class="underline">Demo</a>
             </div>
           </div>
         </article>
         <!-- Duplicar cards según necesites -->
       </div>
-    </section>
-
-    <!-- Experiencia -->
-    <section id="experiencia" class="max-w-5xl mx-auto px-4 py-12">
-      <h2 class="text-2xl font-bold">Experiencia</h2>
-      <ol class="mt-6 relative border-s ps-6">
-        <li class="mb-8 ms-4">
-          <div class="absolute w-3 h-3 bg-blue-600 rounded-full -start-1.5 mt-1.5"></div>
-          <time class="text-xs text-neutral-500 dark:text-neutral-400">2024–2025</time>
-          <h3 class="font-semibold">Proyecto personal · DAM</h3>
-          <p class="text-sm text-neutral-600 dark:text-neutral-300">Apps Java, HTML/CSS y SQL. Enfoque IA.</p>
-        </li>
-        <!-- Añade más items -->
-      </ol>
     </section>
 
     <!-- Habilidades -->
@@ -107,7 +102,7 @@
     <!-- Contacto -->
     <section id="contacto" class="max-w-5xl mx-auto px-4 py-12">
       <h2 class="text-2xl font-bold">Contacto</h2>
-      <p class="text-sm text-neutral-500 dark:text-neutral-400">Respondo en 24h laborables.</p>
+      <p class="text-sm text-neutral-600 dark:text-neutral-400">Disponibilidad completa.</p>
       <form action="https://formspree.io/f/tu_form_id" method="POST" class="mt-6 grid gap-4 max-w-lg">
         <input class="border rounded-xl px-3 py-2" name="nombre" placeholder="Nombre" required />
         <input class="border rounded-xl px-3 py-2" type="email" name="email" placeholder="Email" required />
@@ -117,13 +112,15 @@
     </section>
 
     <!-- Footer -->
-    <footer class="border-t">
-      <div class="max-w-5xl mx-auto px-4 py-8 text-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-        <div>© <span id="year"></span> Tu Nombre</div>
-        <div class="flex gap-4">
-          <a href="https://github.com/tuusuario" class="underline">GitHub</a>
-          <a href="https://www.linkedin.com/in/tuperfil" class="underline">LinkedIn</a>
-          <a href="mailto:tu@email.com" class="underline">Email</a>
+    <footer class="border-t bg-footer-pattern bg-cover bg-center">
+      <div class="backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-neutral-900/60">
+        <div class="max-w-5xl mx-auto px-4 py-8 text-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>Alberto Manzanares <span id="year"></span></div>
+          <div class="flex gap-4">
+            <a href="https://github.com/AlbertoMnzanrs" class="underline">GitHub</a>
+            <a href="https://www.linkedin.com/in/tuperfil" class="underline">LinkedIn</a>
+            <a href="mailto:manzanares.gallego@gmail.com" class="underline">Email</a>
+          </div>
         </div>
       </div>
     </footer>
@@ -143,3 +140,4 @@
     </script>
   </body>
 </html>
+
