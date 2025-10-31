@@ -27,7 +27,6 @@
     <link rel="icon" href="favicon.ico" />
   </head>
   <body class="min-h-screen bg-body-pattern bg-cover bg-center bg-fixed text-neutral-900 dark:text-neutral-100">
-    <!-- Overlay para legibilidad -->
     <div class="fixed inset-0 -z-10 bg-white/50 dark:bg-neutral-950/70 backdrop-blur"></div>
 
     <!-- Header -->
@@ -52,7 +51,8 @@
         <p class="mt-4 text-lg text-neutral-700 dark:text-neutral-300">Desarrollador Python, Java, CSS, HTML, SQL.</p>
         <div class="mt-6 flex gap-3">
           <a href="#proyectos" class="px-4 py-2 rounded-xl bg-blue-600 text-white">Ver proyectos</a>
-          <a href="CV.pdf" class="px-4 py-2 rounded-xl border">Descargar CV</a>
+           <a href="https://albertomnzanrs.github.io/cv-digital/" class="px-4 py-2 rounded-xl border">CV</a>
+          <a href="assets/CV.pdf" class="px-4 py-2 rounded-xl border">PDF CV</a>
         </div>
         <div class="mt-4 text-sm text-neutral-600 dark:text-neutral-400">Madrid · Disponible para remoto</div>
       </div>
@@ -81,14 +81,14 @@
             </div>
           </div>
         </article>
-        <!-- Duplicar cards según necesites -->
-      </div>
-    </section>
+        <!-- Duplicar para añadir los proyectos que vaya haciendo -->
+    
 
     <!-- Habilidades -->
     <section id="habilidades" class="max-w-5xl mx-auto px-4 py-12">
       <h2 class="text-2xl font-bold">Habilidades</h2>
       <div class="mt-4 flex flex-wrap gap-2 text-sm">
+         <span class="px-3 py-1 rounded-full border">IA</span>
         <span class="px-3 py-1 rounded-full border">Java</span>
         <span class="px-3 py-1 rounded-full border">Python</span>
         <span class="px-3 py-1 rounded-full border">React</span>
@@ -96,6 +96,7 @@
         <span class="px-3 py-1 rounded-full border">Tailwind CSS</span>
         <span class="px-3 py-1 rounded-full border">Docker</span>
         <span class="px-3 py-1 rounded-full border">Kubernetes</span>
+
       </div>
     </section>
 
@@ -106,7 +107,7 @@
       <form action="https://formspree.io/f/tu_form_id" method="POST" class="mt-6 grid gap-4 max-w-lg">
         <input class="border rounded-xl px-3 py-2" name="nombre" placeholder="Nombre" required />
         <input class="border rounded-xl px-3 py-2" type="email" name="email" placeholder="Email" required />
-        <textarea class="border rounded-xl px-3 py-2" name="mensaje" rows="5" placeholder="Cómo puedo ayudar" required></textarea>
+        <textarea class="border rounded-xl px-3 py-2" name="mensaje" rows="5" placeholder="" required></textarea>
         <button class="px-4 py-2 rounded-xl bg-blue-600 text-white" type="submit">Enviar</button>
       </form>
     </section>
